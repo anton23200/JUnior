@@ -1,0 +1,32 @@
+##! bin\\compilate\\file\\JUnior.exe
+##! Windows x64 --100
+
+workspace(){
+    nameplace(){
+        name: 'uril'
+        format: '.ju'
+    }
+    diskplace(){
+        BasePath: '$? C:\\Program Files\\JUnior\\lib\\Windows\\x64\\utilman\\'
+        stdUrilPath: '@!BasePath\\uril\\'
+    }
+    dataplace(){
+        lib(){@null}
+        exit(){
+            Err(-1)
+            Okk(0)
+            None(?)
+            Stop(1)
+        }
+    }
+    codeplace(){
+        #[no_main];
+        #[no_std];
+        #[Panic]:: Status(DefaultStatus(Stop(1)));
+        #[Panic]:: Status(None(?));
+
+        use $codespace::custom.codespace = code(){
+            
+        }
+    }
+}
